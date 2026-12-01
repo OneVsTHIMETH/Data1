@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Ato | Shop Inventory</title><link rel="stylesheet" href="style.css"><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script></head>
+<body>
+<header class="topbar"><div><div class="eyebrow">VEHICLE SPARE PARTS</div><h1>Ato</h1><p>Shop Inventory Management</p></div><div class="connection" id="connection">Connecting…</div></header>
+<main>
+<section class="stats"><article><span>Total rows</span><strong id="totalCount">0</strong></article><article><span>Total quantity</span><strong id="totalQty">0</strong></article><article><span>Selected rows</span><strong id="selectedCount">0</strong></article></section>
+<section class="panel">
+ <div class="panel-head"><div><h2>Shop inventory</h2><p>Drag the ⠿ handle to move any row. Tick rows and copy them; paste is available only on a blank spacer row.</p></div>
+ <div class="actions"><button id="exportBtn">Export Excel</button><button id="saveAll" class="primary">Save to Supabase</button></div></div>
+ <div class="toolbar"><input id="inventorySearch" placeholder="Search name, brand, code, category, vehicle, color, position, notes…"><span id="rowCount" class="muted">0 rows</span></div>
+ <div class="selectionbar"><label><input type="checkbox" id="selectVisible"> Select visible rows</label><button id="copySelected">Copy selected rows</button><span class="hint" id="selectionHint">Select rows using the tick boxes.</span></div>
+ <div class="table-wrap"><table id="inventoryTable"><thead><tr><th>Tick</th><th>Move / #</th><th>Product name</th><th>Brand</th><th>Product code</th><th>Category</th><th>Vehicle / model</th><th>Color</th><th>Position</th><th>Quantity</th><th>Price (Rs.)</th><th>Notes</th><th>Actions</th></tr></thead><tbody id="inventoryBody"></tbody></table></div>
+ <div class="bottom-actions"><button id="addProductBottom" class="primary" type="button">＋ Add Product</button><button id="saveAllBottom">Save changes</button><span class="hint">Quantity: use − / + or type. Brand, Category and Vehicle / model lists use existing inventory values; choose _ for blank or add a custom value.</span></div>
+</section>
+<section class="panel setup"><h2>Database connection</h2><p>Supabase URL and anon/publishable key are configured in <code>app.js</code>. No account login is required.</p><p id="setupStatus" class="muted">Connecting to database…</p><p class="hint">Run the included <code>supabase.sql</code> in Supabase SQL Editor first. Existing inventory values populate the dropdowns. Use the row Actions to add products, space rows and titles; press Save to Supabase to keep changes.</p></section>
+</main><footer>Ato · Shop Inventory</footer><script src="app.js"></script></body></html>
