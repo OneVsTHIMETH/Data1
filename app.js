@@ -1,7 +1,7 @@
 // Ato Shop Inventory. Put the Supabase project URL and anon/publishable key below.
 // Never put a service_role key in browser code.
-const SUPABASE_URL = 'https://brmilfcnnskmlyswzibn.supabase.co';
-const SUPABASE_ANON_KEY = 'sb_publishable_h5IcSqN20WFFROdtGYVOVA_eVhrcqUA';
+const SUPABASE_URL = "https://brmilfcnnskmlyswzibn.supabase.co";
+const SUPABASE_ANON_KEY = "sb_publishable_h5IcSqN20WFFROdtGYVOVA_eVhrcqUA";
 const $ = id => document.getElementById(id);
 let sb = null, inventory = [], originalIds = new Set(), dirty = false, selected = new Set(), copiedRows = [];
 const undoStack = [], redoStack = [];
